@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Did You Work in California? You May Have a Claim | Glenn, Stuckey & Partners, LLP</title>
+<meta name="description" content="Former California workers may have cumulative trauma injury claims. Athletes, drivers, teachers, construction workers — find out if you qualify. Free eligibility review, no obligation.">
+<style>
+  :root{
+    --navy:#0e1b2c;
+    --navy-2:#16273d;
+    --navy-3:#1f3550;
+    --panel:#152538;
+    --gold:#c8a24a;
+    --gold-2:#e3c476;
+    --ink:#0b1521;
+    --paper:#f5f3ee;
+    --paper-2:#ffffff;
+    --text:#e8edf3;
+    --muted:#a9b6c6;
+    --line:rgba(200,162,74,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    background:var(--navy);
+    color:var(--text);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sans{font-family:'Helvetica Neue',Arial,sans-serif}
+
+  /* Top bar */
+  .topbar{
+    background:var(--ink);
+    border-bottom:1px solid var(--line);
+    padding:14px 20px;
+  }
+  .topbar-inner{
+    max-width:1080px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  }
+  .brand{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:.5px;color:#fff;font-size:17px}
+  .brand span{color:var(--gold)}
+  .topbar .phone{font-family:'Helvetica Neue',Arial,sans-serif;color:var(--muted);font-size:14px}
+  .topbar .phone a{color:var(--gold-2);text-decoration:none;font-weight:600}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 50% -10%, rgba(200,162,74,.12), transparent 60%),
+      linear-gradient(180deg,var(--navy) 0%, var(--navy-2) 100%);
+    padding:46px 20px 30px;
+    text-align:center;
+  }
+  .eyebrow{
+    font-family:'Helvetica Neue',Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700;
+    color:var(--gold);margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(28px,5vw,46px);
+    line-height:1.15;color:#fff;max-width:880px;margin:0 auto 16px;
+    font-weight:700;
+  }
+  h1 .hl{color:var(--gold-2)}
+  .sub{
+    font-size:clamp(16px,2.4vw,20px);color:var(--muted);max-width:720px;margin:0 auto 26px;
+  }
+
+  /* Video */
+  .video-wrap{max-width:760px;margin:0 auto}
+  .video-box{
+    position:relative;width:100%;padding-top:56.25%;
+    background:linear-gradient(135deg,#0a1320,#1a2c44);
+    border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .video-box video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+  .video-box .placeholder{
+    position:absolute;inset:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:14px;cursor:pointer;
+    color:var(--muted);font-family:'Helvetica Neue',Arial,sans-serif;
+  }
+  .play-btn{
+    width:84px;height:84px;border-radius:50%;
+    background:var(--gold);display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 0 10px rgba(200,162,74,.18);transition:transform .2s ease;
+  }
+  .video-box:hover .play-btn{transform:scale(1.06)}
+  .play-btn::after{content:"";border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--ink);margin-left:6px}
+  .video-cap{font-size:13px;letter-spacing:1px;text-transform:uppercase}
+  .video-hint{font-size:12px;color:#6f7f92;margin-top:10px;font-family:'Helvetica Neue',Arial,sans-serif}
+
+  /* CTA buttons */
+  .cta{
+    display:inline-block;font-family:'Helvetica Neue',Arial,sans-serif;
+    background:linear-gradient(180deg,var(--gold-2),var(--gold));
+    color:var(--ink);font-weight:800;font-size:clamp(16px,2.2vw,20px);
+    text-decoration:none;padding:18px 34px;border-radius:8px;letter-spacing:.4px;
+    box-shadow:0 10px 26px rgba(200,162,74,.35);
+    transition:transform .15s ease, box-shadow .15s ease;
+    border:none;cursor:pointer;
+  }
+  .cta:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(200,162,74,.5)}
+  .cta-note{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+  .cta-block{text-align:center;margin:34px auto}
+
+  /* Sections */
+  section{padding:48px 20px}
+  .wrap{max-width:780px;margin:0 auto}
+  .lead{
+    font-size:clamp(19px,2.6vw,24px);color:#fff;text-align:center;font-weight:700;margin-bottom:8px;
+  }
+  .band{background:var(--navy-2)}
+  .band-dark{background:var(--ink)}
+  p.body{font-size:clamp(16px,2.1vw,18px);color:var(--text);margin:0 auto 18px;max-width:680px;text-align:center}
+  p.body.left{text-align:left}
+  .quote{
+    font-size:clamp(20px,3vw,28px);font-style:italic;color:var(--gold-2);
+    text-align:center;max-width:640px;margin:6px auto 22px;line-height:1.4;
+  }
+
+  /* Worker chips */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:680px;margin:24px auto 0}
+  .chip{
+    font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600;
+    background:var(--panel);color:var(--text);border:1px solid var(--line);
+    padding:9px 16px;border-radius:30px;
+  }
+  /* Conditions list */
+  .conditions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:600px;margin:18px auto 0}
+  .cond{font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;color:var(--muted);border-bottom:2px solid var(--gold);padding-bottom:3px}
+
+  .divider{height:1px;background:var(--line);max-width:120px;margin:30px auto;border:0}
+
+  /* Authority badges */
+  .badges{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin-top:26px}
+  .badge{
+    font-family:'Helvetica Neue',Arial,sans-serif;text-align:center;
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:16px 20px;min-width:150px;
+  }
+  .badge .num{font-size:26px;font-weight:800;color:var(--gold-2)}
+  .badge .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:760px;margin:30px auto 0}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px 18px;text-align:center}
+  .step .n{font-family:'Helvetica Neue',Arial,sans-serif;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+  .step h4{font-family:'Helvetica Neue',Arial,sans-serif;color:#fff;font-size:16px;margin-bottom:6px}
+  .step p{font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;color:var(--muted);line-height:1.55}
+
+  /* Reassurance row */
+  .reassure{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:8px}
+  .reassure div{font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;color:var(--text);display:flex;align-items:center;gap:8px}
+  .check{color:var(--gold);font-weight:900}
+
+  /* Final CTA */
+  .final{
+    background:
+      radial-gradient(900px 400px at 50% 120%, rgba(200,162,74,.16), transparent 60%),
+      var(--ink);
+    text-align:center;
+  }
+  .final h2{font-size:clamp(24px,4vw,38px);color:#fff;max-width:720px;margin:0 auto 14px}
+  .final .hl{color:var(--gold-2)}
+
+  /* Footer */
+  footer{background:#08111c;border-top:1px solid var(--line);padding:34px 20px;font-family:'Helvetica Neue',Arial,sans-serif}
+  .foot-inner{max-width:1080px;margin:0 auto;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+  .foot-inner a{color:var(--gold-2);text-decoration:none}
+  .foot-name{color:#fff;font-weight:700;font-size:15px;margin-bottom:6px}
+  .disclaimer{font-size:11px;color:#6f7f92;max-width:760px;margin:18px auto 0;line-height:1.6}
+
+  @media(max-width:640px){
+    .steps{grid-template-columns:1fr}
+    section{padding:38px 18px}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">GLENN, STUCKEY &amp; <span>PARTNERS</span>, LLP</div>
+      <div class="phone">Call: <a href="tel:7146448981">714-644-8981</a></div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="eyebrow">For Former California Workers</div>
+    <h1>Did You Work in California? You May Have a Claim You <span class="hl">Don't Know About.</span></h1>
+    <p class="sub">Many former California workers carry cumulative trauma injuries that don't surface until years after they stop working. Watch the short video below — then find out if you qualify.</p>
+
+    <div class="video-wrap">
+      <div class="video-box">
+        <video id="vsl" controls preload="metadata" playsinline poster="vsl-poster-final.jpg" aria-label="Video message">
+          <source src="vsl-video-final.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <div class="cta-block">
+      <a class="cta" href="https://www.glennstuckey.com/contact">Start My Free Eligibility Review →</a>
+      <div class="cta-note">Takes about 2 minutes &nbsp;|&nbsp; No obligation &nbsp;|&nbsp; Confidential</div>
+    </div>
+  </header>
+
+  <!-- Hook -->
+  <section>
+    <div class="wrap">
+      <p class="lead">There's something many former California workers were never told.</p>
+      <p class="body">Were you a professional athlete, coach, UPS driver, FedEx driver, Sysco driver, teacher, construction worker — or did you spend years doing repetitive physical work?</p>
+      <p class="body">If so, you may have cumulative trauma injuries that built up over time and didn't show up until long after the job ended. Many people assume it's simply too late to do anything about it. In some situations, that assumption may not be correct.</p>
+
+      <div class="chips" aria-label="Common occupations">
+        <span class="chip">Pro Athletes</span>
+        <span class="chip">Coaches</span>
+        <span class="chip">UPS Drivers</span>
+        <span class="chip">FedEx Drivers</span>
+        <span class="chip">Sysco Drivers</span>
+        <span class="chip">Teachers</span>
+        <span class="chip">Construction Workers</span>
+        <span class="chip">Warehouse Workers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Build curiosity -->
+  <section class="band">
+    <div class="wrap">
+      <p class="body" style="color:var(--muted)">Every week we speak with people who tell us the same thing:</p>
+      <p class="quote">"I wish someone had told me this years ago."</p>
+      <p class="body">Some worked decades ago. Some have already retired. Some are living with chronic pain or injuries they believe came from years of repetitive work. Many simply never knew they should ask whether they had any legal rights.</p>
+
+      <div class="conditions" aria-label="Common conditions">
+        <span class="cond">Back pain</span>
+        <span class="cond">Shoulder injuries</span>
+        <span class="cond">Knee problems</span>
+        <span class="cond">Neck injuries</span>
+        <span class="cond">Other conditions</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Authority -->
+  <section>
+    <div class="wrap">
+      <p class="lead">A team that understands these claims.</p>
+      <p class="body">Our team has helped workers across many industries — including professional athletes, coaches, delivery drivers, warehouse workers, and other California employees — understand their options. Every situation is different, which is why the first step is simply determining whether you may have a claim.</p>
+
+      <div class="badges">
+        <div class="badge"><div class="num">Athletes</div><div class="lbl">to Drivers</div></div>
+        <div class="badge"><div class="num">CA</div><div class="lbl">Workers Comp Focus</div></div>
+        <div class="badge"><div class="num">Free</div><div class="lbl">Eligibility Review</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="band-dark">
+    <div class="wrap">
+      <p class="lead">How the free review works</p>
+      <div class="steps">
+        <div class="step">
+          <div class="n">1</div>
+          <h4>Answer a Few Questions</h4>
+          <p>Complete our short eligibility questionnaire. It only takes a couple of minutes.</p>
+        </div>
+        <div class="step">
+          <div class="n">2</div>
+          <h4>We Review It</h4>
+          <p>Our office reviews your information and assesses whether it makes sense to talk.</p>
+        </div>
+        <div class="step">
+          <div class="n">3</div>
+          <h4>We Let You Know</h4>
+          <p>If it's worth a confidential conversation, we'll reach out. No obligation either way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <div class="wrap">
+      <h2>Don't assume you don't qualify. <span class="hl">Find out.</span></h2>
+      <p class="body">If you worked in California and believe your job may have contributed to long-term injuries, take two minutes to complete our free eligibility questionnaire.</p>
+
+      <div class="reassure">
+        <div><span class="check">✓</span> Free review</div>
+        <div><span class="check">✓</span> No obligation</div>
+        <div><span class="check">✓</span> Confidential</div>
+        <div><span class="check">✓</span> ~2 minutes</div>
+      </div>
+
+      <div class="cta-block">
+        <a class="cta" href="https://www.glennstuckey.com/contact">Begin My Free Eligibility Review →</a>
+        <div class="cta-note">Click above to get started — or call <a href="tel:7146448981" style="color:var(--gold-2)">714-644-8981</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-inner">
+      <div class="foot-name">Glenn, Stuckey &amp; Partners, LLP</div>
+      18301 Von Karman Avenue, Suite 830, Irvine, CA 92612<br>
+      Phone: <a href="tel:7146448981">714-644-8981</a> &nbsp;|&nbsp; Fax: 714-644-9401 &nbsp;|&nbsp; <a href="mailto:GSP@GlennStuckey.com">GSP@GlennStuckey.com</a><br>
+      <a href="https://www.glennstuckey.com">www.glennstuckey.com</a>
+      <div class="disclaimer">
+        This page is attorney advertising and is for general informational purposes only. It does not constitute legal advice, and no attorney-client relationship is formed by submitting the eligibility questionnaire or contacting our office. Every case is different and prior results do not guarantee a similar outcome. Eligibility and any potential claim depend on the specific facts of your situation.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+                                                                                                                                                                                                                                                                                                                                                                                                                       
